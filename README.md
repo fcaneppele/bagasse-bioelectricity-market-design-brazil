@@ -17,7 +17,8 @@ reviewed. It does not replace the primary sources.
 | `data/derived/COVERAGE.md` | Coverage, extraction date, missing values, SHA-256 of raw files, check against Table 1 |
 | `data/derived/table1_abridged_as_published.csv` | The nine months printed in Table 1 of the manuscript |
 | `data/derived/table1_check.csv` | Published vs. recomputed values |
-| `docs/document_log.csv` | Regulatory instruments, CCEE bulletins and STJ decisions reviewed, with verification status |
+| `docs/document_log.csv` | Regulatory instruments, CCEE bulletins and STJ decisions reviewed, with URL, archived copy and verification status |
+| `docs/source_documents/` | Copies of cited official acts (v1.1.0): the four STJ decisions (full text as published by the court) and Portaria MME nº 564/2014. Official acts and court decisions are not protected by copyright in Brazil (Law 9,610/1998, art. 8, IV) |
 | `scripts/build_monthly_series.py` | Builds the derived files from `data/raw/` |
 | `scripts/make_figure1.py` | Draws Fig. 1 of the paper from the derived series |
 | `figures/Figure_1.pdf`, `figures/Figure_1.png` | Fig. 1 (vector and 340-dpi raster) |
@@ -31,7 +32,12 @@ reviewed. It does not replace the primary sources.
 - **STJ**, REsp 1.950.332/RJ (and its Embargos de Declaração) and REsp 1.945.210/RS
 - **ANEEL**, Resolução Normativa nº 1.080/2023
 
-Full locations are in `docs/document_log.csv` and in the manuscript's reference list.
+Full locations, including Internet Archive copies of the non-academic web sources, are in `docs/document_log.csv` and in the manuscript's reference list.
+
+## Versions
+
+- **v1.1.0** (2026-11-30): adds `docs/source_documents/` and archived-copy locators to the document log. Data and scripts unchanged.
+- **v1.0.0** (2026-11-18): initial release.
 
 ## Reproducing the numbers in the paper
 
