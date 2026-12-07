@@ -1,4 +1,4 @@
-# Sources manifest (v1.2.1)
+# Sources manifest (v1.2.2)
 
 Each deposited file, the reference it supports in the manuscript, where it was obtained, an archived copy, its SHA-256 and the legal or licence basis for redistribution. No rights are claimed over third-party documents.
 
