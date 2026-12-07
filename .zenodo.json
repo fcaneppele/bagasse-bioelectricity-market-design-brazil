@@ -1,7 +1,7 @@
 {
   "title": "Bagasse bioelectricity market design in Brazil: derived BIOMASSA_ACL series and document log",
   "upload_type": "dataset",
-  "description": "Derived monthly series of installed capacity, physical guarantee and generation of ACL-participating biomass plants (CCEE dataset BIOMASSA_ACL, October 2023 to September 2026), processing scripts, the log of regulatory and judicial documents reviewed and copies of the official regulatory, institutional and judicial documents cited (Laws 10,848/2004 and 13,576/2017, Decree 5,177/2004, ANEEL REN 1,080/2023, CNPE Resolution 3/2013, Portaria MME 564/2014, four STJ decisions; official acts not subject to copyright under Brazilian Law 9,610/1998, art. 8, IV; and EPE report EPE-DEE-RE-056/2023-r0 under CC BY 4.0), with a sources manifest giving URL, archived copy, SHA-256 and legal basis for each file, structured extracts (with extraction code and SHA-256 of the source copies) of the two CCEE judicial-actions bulletins cited, whose original documents are not redistributed, supporting a manuscript submitted to Utilities Policy. Primary source: CCEE Dados Abertos (CC BY 4.0).",
+  "description": "Derived monthly series of installed capacity, physical guarantee and generation of ACL-participating biomass plants (CCEE dataset BIOMASSA_ACL, October 2023 to September 2026), processing scripts, the log of regulatory and judicial documents reviewed and copies of the official regulatory, institutional and judicial documents cited (Laws 10,848/2004 and 13,576/2017, Decree 5,177/2004, ANEEL REN 1,080/2023, CNPE Resolution 3/2013, Portaria MME 564/2014, four STJ decisions; official acts not subject to copyright under Brazilian Law 9,610/1998, art. 8, IV; and EPE report EPE-DEE-RE-056/2023-r0 under CC BY 4.0), with a sources manifest giving URL, archived copy, SHA-256 and legal basis for each file, copies of the CCEE notices and bulletin cited (redistributed unmodified for verification only; rights remain with CCEE) and of Brazil's 2024 NDC, structured extracts (with extraction code and SHA-256 of the source copies) of the two CCEE judicial-actions bulletins cited, supporting a manuscript submitted to Utilities Policy. Primary source: CCEE Dados Abertos (CC BY 4.0).",
   "creators": [
     {
       "name": "Caneppele, Fernando de Lima",
@@ -35,5 +35,5 @@
     "sugarcane bagasse"
   ],
   "access_right": "open",
-  "version": "1.2.0"
+  "version": "1.2.1"
 }

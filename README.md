@@ -22,7 +22,7 @@ reviewed. It does not replace the primary sources.
 | `scripts/extract_ccee_bulletins.py` | Retrieves the two bulletins from their Internet Archive copies, hashes them and writes the two files above |
 | `DATA_LICENSE.md` | Origin, licence and collection date of each data file |
 | `docs/document_log.csv` | Regulatory instruments, CCEE bulletins and STJ decisions reviewed, with URL, archived copy and verification status |
-| `docs/source_documents/` | Copies of the official, institutional and judicial documents cited (see `SOURCES_MANIFEST.md`): Laws 10,848/2004 and 13,576/2017, Decree 5,177/2004, ANEEL REN nº 1.080/2023 (DOU pages), CNPE Resolution nº 3/2013, Portaria MME nº 564/2014, the four STJ decisions, and EPE report EPE-DEE-RE-056/2023-r0 |
+| `docs/source_documents/` | Copies of the official, institutional and judicial documents cited (see `SOURCES_MANIFEST.md`): Laws 10,848/2004 and 13,576/2017, Decree 5,177/2004, ANEEL REN nº 1.080/2023 (DOU pages), CNPE Resolution nº 3/2013, Portaria MME nº 564/2014, the four STJ decisions, EPE report EPE-DEE-RE-056/2023-r0, the three CCEE documents cited and Brazil's 2024 NDC |
 | `SOURCES_MANIFEST.md` | For each deposited file: reference in the paper, source URL, archived copy, SHA-256 and legal or licence basis; list of cited documents not deposited and why |
 | `scripts/build_monthly_series.py` | Builds the derived files from `data/raw/` |
 | `scripts/make_figure1.py` | Draws Fig. 1 of the paper from the derived series |
@@ -43,6 +43,7 @@ Full locations, including Internet Archive copies of the non-academic web source
 
 ## Versions
 
+- **v1.2.1** (2026-12-07): adds copies of the three CCEE documents cited (notices 432/14 and 952/23, March 2026 SUM001 bulletin) and of Brazil's NDC (November 2024). Data and scripts unchanged.
 - **v1.2.0** (2026-12-04): adds copies of Laws 10,848/2004 and 13,576/2017, Decree 5,177/2004, ANEEL REN nº 1.080/2023 (DOU pages 58-59), CNPE Resolution nº 3/2013 and EPE report EPE-DEE-RE-056/2023-r0; adds `SOURCES_MANIFEST.md`, `DATA_LICENSE.md`, and structured extracts of the two CCEE SUM001 bulletins with their extraction script. BIOMASSA_ACL data and scripts unchanged.
 - **v1.1.0** (2026-11-30): adds `docs/source_documents/` and archived-copy locators to the document log. Data and scripts unchanged.
 - **v1.0.0** (2026-11-18): initial release.
@@ -85,11 +86,12 @@ Third-party documents in `docs/source_documents/` are redistributed unmodified f
 
 - Laws, decrees, regulatory resolutions, ministerial ordinances and court decisions are official acts, not protected by copyright in Brazil (Law 9,610/1998, art. 8, IV).
 - EPE report EPE-DEE-RE-056/2023-r0: © EPE, CC BY 4.0, per the notice on https://www.epe.gov.br/pt ("Todo o conteúdo deste site está publicado sob a licença Creative Commons Atribuição 4.0 Internacional (CC BY 4.0)").
-- CCEE notices and bulletins cited in the paper are **not** redistributed (no explicit reproduction permission found). They are referenced by URL, Internet Archive copy and SHA-256, and the facts used from the two SUM001 bulletins are deposited as structured data with the extraction code (see `DATA_LICENSE.md`).
+- CCEE notices and bulletin cited in the paper (from v1.2.1): © CCEE, no explicit reproduction licence; redistributed unmodified only so that the citations can be verified; rights remain with CCEE and the files will be removed on request. The facts used from the two SUM001 bulletins are also deposited as structured data with the extraction code (see `DATA_LICENSE.md`).
+- Brazil's NDC (UNFCCC, 2024): official document of the Government of Brazil (Law 9,610/1998, art. 8, IV).
 
 ## Citation
 
-See `CITATION.cff`. Archived on Zenodo: version 1.0.0, [10.5281/zenodo.24327807](https://doi.org/10.5281/zenodo.24327807)
+See `CITATION.cff`. Archived on Zenodo: version 1.2.0, [10.5281/zenodo.24933289](https://doi.org/10.5281/zenodo.24933289)
 (all versions: [10.5281/zenodo.24327806](https://doi.org/10.5281/zenodo.24327806)).
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24327807.svg)](https://doi.org/10.5281/zenodo.24327807)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24327806.svg)](https://doi.org/10.5281/zenodo.24327806)
