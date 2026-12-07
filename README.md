@@ -17,8 +17,13 @@ reviewed. It does not replace the primary sources.
 | `data/derived/COVERAGE.md` | Coverage, extraction date, missing values, SHA-256 of raw files, check against Table 1 |
 | `data/derived/table1_abridged_as_published.csv` | The nine months printed in Table 1 of the manuscript |
 | `data/derived/table1_check.csv` | Published vs. recomputed values |
+| `data/derived/ccee_sum001_adjustments.csv` | Adjustments listed in the two CCEE SUM001 bulletins cited (June 2014: 12; March 2026: 5 + 5), extracted as factual fields; the CCEE PDFs/pages themselves are not redistributed |
+| `data/derived/ccee_sources.csv` | Exact reference of each CCEE document cited: notice number, reference month, URL, Internet Archive copy, SHA-256 of the retrieved bytes |
+| `scripts/extract_ccee_bulletins.py` | Retrieves the two bulletins from their Internet Archive copies, hashes them and writes the two files above |
+| `DATA_LICENSE.md` | Origin, licence and collection date of each data file |
 | `docs/document_log.csv` | Regulatory instruments, CCEE bulletins and STJ decisions reviewed, with URL, archived copy and verification status |
-| `docs/source_documents/` | Copies of cited official acts (v1.1.0): the four STJ decisions (full text as published by the court) and Portaria MME nº 564/2014. Official acts and court decisions are not protected by copyright in Brazil (Law 9,610/1998, art. 8, IV) |
+| `docs/source_documents/` | Copies of the official, institutional and judicial documents cited (see `SOURCES_MANIFEST.md`): Laws 10,848/2004 and 13,576/2017, Decree 5,177/2004, ANEEL REN nº 1.080/2023 (DOU pages), CNPE Resolution nº 3/2013, Portaria MME nº 564/2014, the four STJ decisions, and EPE report EPE-DEE-RE-056/2023-r0 |
+| `SOURCES_MANIFEST.md` | For each deposited file: reference in the paper, source URL, archived copy, SHA-256 and legal or licence basis; list of cited documents not deposited and why |
 | `scripts/build_monthly_series.py` | Builds the derived files from `data/raw/` |
 | `scripts/make_figure1.py` | Draws Fig. 1 of the paper from the derived series |
 | `figures/Figure_1.pdf`, `figures/Figure_1.png` | Fig. 1 (vector and 340-dpi raster) |
@@ -31,11 +36,14 @@ reviewed. It does not replace the primary sources.
 - **CCEE**, Comunicado 952/23 and the bulletin "Ajustes relativos às ações judiciais do relatório SUM001"
 - **STJ**, REsp 1.950.332/RJ (and its Embargos de Declaração) and REsp 1.945.210/RS
 - **ANEEL**, Resolução Normativa nº 1.080/2023
+- **CNPE**, Resolução nº 3/2013
+- **Laws and decrees**: Lei nº 10.848/2004, Decreto nº 5.177/2004, Lei nº 13.576/2017
 
 Full locations, including Internet Archive copies of the non-academic web sources, are in `docs/document_log.csv` and in the manuscript's reference list.
 
 ## Versions
 
+- **v1.2.0** (2026-12-04): adds copies of Laws 10,848/2004 and 13,576/2017, Decree 5,177/2004, ANEEL REN nº 1.080/2023 (DOU pages 58-59), CNPE Resolution nº 3/2013 and EPE report EPE-DEE-RE-056/2023-r0; adds `SOURCES_MANIFEST.md`, `DATA_LICENSE.md`, and structured extracts of the two CCEE SUM001 bulletins with their extraction script. BIOMASSA_ACL data and scripts unchanged.
 - **v1.1.0** (2026-11-30): adds `docs/source_documents/` and archived-copy locators to the document log. Data and scripts unchanged.
 - **v1.0.0** (2026-11-18): initial release.
 
@@ -66,12 +74,18 @@ difference between the recomputed values and Table 1.
 - It has not been confirmed whether the guarantee field reports plant totals or the portion allocated to the ACL.
   The guarantee-to-capacity ratio is therefore descriptive only, and is not a capacity factor.
 - No interrupted-time-series or causal analysis is performed.
-- The systematic coding of the ~139 CCEE judicial-actions bulletins has **not** been executed; the document log
+- The systematic coding of the archive of CCEE judicial-actions bulletins has **not** been executed; the document log
   covers only the bounded corpus described in Section 3.2 of the paper.
 
 ## Licence
 
 Code: MIT (see `LICENSE`). Derived data and documentation: CC BY 4.0. Raw CCEE data: CC BY 4.0, © CCEE.
+
+Third-party documents in `docs/source_documents/` are redistributed unmodified for verification only, and no rights are claimed over them:
+
+- Laws, decrees, regulatory resolutions, ministerial ordinances and court decisions are official acts, not protected by copyright in Brazil (Law 9,610/1998, art. 8, IV).
+- EPE report EPE-DEE-RE-056/2023-r0: © EPE, CC BY 4.0, per the notice on https://www.epe.gov.br/pt ("Todo o conteúdo deste site está publicado sob a licença Creative Commons Atribuição 4.0 Internacional (CC BY 4.0)").
+- CCEE notices and bulletins cited in the paper are **not** redistributed (no explicit reproduction permission found). They are referenced by URL, Internet Archive copy and SHA-256, and the facts used from the two SUM001 bulletins are deposited as structured data with the extraction code (see `DATA_LICENSE.md`).
 
 ## Citation
 
