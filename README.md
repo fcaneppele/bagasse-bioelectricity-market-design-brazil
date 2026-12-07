@@ -17,7 +17,7 @@ reviewed. It does not replace the primary sources.
 | `data/derived/COVERAGE.md` | Coverage, extraction date, missing values, SHA-256 of raw files, check against Table 1 |
 | `data/derived/table1_abridged_as_published.csv` | The nine months printed in Table 1 of the manuscript |
 | `data/derived/table1_check.csv` | Published vs. recomputed values |
-| `data/derived/ccee_sum001_adjustments.csv` | Adjustments listed in the two CCEE SUM001 bulletins cited (June 2014: 12; March 2026: 5 + 5), extracted as factual fields; the CCEE PDFs/pages themselves are not redistributed |
+| `data/derived/ccee_sum001_adjustments.csv` | Adjustments listed in the two CCEE SUM001 bulletins cited (June 2014: 12; March 2026: 5 + 5), extracted as factual fields; copies of the bulletins themselves are in `docs/source_documents/` (from v1.2.1) |
 | `data/derived/ccee_sources.csv` | Exact reference of each CCEE document cited: notice number, reference month, URL, Internet Archive copy, SHA-256 of the retrieved bytes |
 | `scripts/extract_ccee_bulletins.py` | Retrieves the two bulletins from their Internet Archive copies, hashes them and writes the two files above |
 | `DATA_LICENSE.md` | Origin, licence and collection date of each data file |
@@ -56,7 +56,8 @@ The paper cites each regulatory, institutional and judicial document by its copy
 | CCEE, 2023 | CCEE Notice 952/23 | https://www.ccee.org.br/web/guest/-/co-reformulacao-do-mecanismo-de-alocacao-de-energia-do-acl-para-o-acr | 30 November 2026 | `docs/source_documents/CCEE_CO_952-23_2023-12-11.pdf` |
 | CCEE, 2026 | CCEE SUM001 bulletin, March 2026 | https://www.ccee.org.br/documents/80415/31124691/CO%20-%20Ajustes%20relativos%20%C3%A0s%20a%C3%A7%C3%B5es%20judiciais%20do%20relat%C3%B3rio%20SUM001%20-%20Mar%C3%A7o-2026.pdf/925c93d7-e74b-fcd6-f86a-88b784be405e | 30 November 2026 | `docs/source_documents/CCEE_SUM001_2026-03.pdf` |
 | CCEE, n.d. | CCEE Dados Abertos, dataset BIOMASSA_ACL | https://dadosabertos.ccee.org.br/dataset/biomassa_acl | 30 November 2026 (files downloaded 17 November 2026) | `data/raw/` |
-| CNPE, 2013 | CNPE Resolution nº 3/2013 (DOU 08/03/2013, S1, p. 3) | https://www.gov.br/mme/pt-br/arquivos/resoluxo-cnpe-nx-3-2013-nr.pdf | 7 December 2026 | `docs/source_documents/CNPE_Resolucao_3_2013-03-06.pdf`, `docs/source_documents/CNPE_Resolucao_3_2013_DOU_2013-03-08.pdf` |
+| CNPE, 2013 | CNPE Resolution nº 3/2013, Ministry of Mines and Energy text | https://www.gov.br/mme/pt-br/arquivos/resoluxo-cnpe-nx-3-2013-nr.pdf | 7 December 2026 | `docs/source_documents/CNPE_Resolucao_3_2013-03-06.pdf` |
+| CNPE, 2013 | CNPE Resolution nº 3/2013, Diário Oficial da União 08/03/2013, Section 1, pp. 3–4 | https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/03/2013&jornal=1&pagina=3 (p. 4: same address with pagina=4) | 7 December 2026 | `docs/source_documents/CNPE_Resolucao_3_2013_DOU_2013-03-08.pdf` |
 | EPE, 2023 | EPE report EPE-DEE-RE-056/2023-r0 | https://www.epe.gov.br/sites-pt/publicacoes-dados-abertos/publicacoes/PublicacoesArquivos/publicacao-523/topico-547/EPE_DEE_RE_056_2023_r0.pdf | 7 December 2026 | `docs/source_documents/EPE_DEE_RE_056_2023-09-04.pdf` |
 | MME, 2014 | Portaria MME nº 564/2014 | https://www.gov.br/mme/pt-br/assuntos/secretarias/sntep/dpe/garantia-fisica-1/portarias/prt2014564mme.pdf | 7 December 2026 | `docs/source_documents/MME_Portaria_564_2014.pdf` |
 | STJ, 2023 | STJ, REsp 1.950.332/RJ | https://scon.stj.jus.br/SCON/GetInteiroTeorDoAcordao?num_registro=202102280420&dt_publicacao=02/10/2023 | 7 December 2026 | `docs/source_documents/STJ_REsp_1950332_RJ_2023-10-02.pdf` |
@@ -66,6 +67,7 @@ The paper cites each regulatory, institutional and judicial document by its copy
 
 ## Versions
 
+- **v1.2.3** (2026-12-07): replaces the CNPE Resolution nº 3/2013 Diário Oficial copy with the official DOU pages 3–4 (the previous copy's crop box displayed a different act on the same page); corrects README statements on the CCEE copies and the CNPE locations; `ccee_sources.csv` records that the CCEE documents are deposited; document log period of BIOMASSA_ACL corrected. Data and figures unchanged.
 - **v1.2.2** (2026-12-07): README lists the original location and last-access date of every document cited, which the paper now cites by its copy in this repository. No change to data, scripts or deposited files.
 - **v1.2.1** (2026-12-07): adds copies of the three CCEE documents cited (notices 432/14 and 952/23, March 2026 SUM001 bulletin) and of Brazil's NDC (November 2024). Data and scripts unchanged.
 - **v1.2.0** (2026-12-04): adds copies of Laws 10,848/2004 and 13,576/2017, Decree 5,177/2004, ANEEL REN nº 1.080/2023 (DOU pages 58-59), CNPE Resolution nº 3/2013 and EPE report EPE-DEE-RE-056/2023-r0; adds `SOURCES_MANIFEST.md`, `DATA_LICENSE.md`, and structured extracts of the two CCEE SUM001 bulletins with their extraction script. BIOMASSA_ACL data and scripts unchanged.
@@ -116,6 +118,6 @@ Third-party documents in `docs/source_documents/` are redistributed unmodified f
 ## Citation
 
 See `CITATION.cff`. Archived on Zenodo; all versions: [10.5281/zenodo.24327806](https://doi.org/10.5281/zenodo.24327806)
-(resolves to the latest version). Version 1.2.1: [10.5281/zenodo.24934466](https://doi.org/10.5281/zenodo.24934466).
+(the concept DOI always resolves to the latest version; each version's own DOI is shown on its Zenodo page).
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24327806.svg)](https://doi.org/10.5281/zenodo.24327806)

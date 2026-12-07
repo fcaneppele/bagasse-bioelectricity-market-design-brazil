@@ -39,6 +39,12 @@ SOURCES = [
     },
 ]
 
+DEPOSITED = {  # copies deposited in docs/source_documents/ from v1.2.1
+    "CCEE (2014)": "yes: docs/source_documents/CCEE_CO_432-14_SUM001_2014-07-29.pdf (PDF rendering of the archived web page)",
+    "CCEE (2023)": "yes: docs/source_documents/CCEE_CO_952-23_2023-12-11.pdf (PDF rendering of the archived web page)",
+    "CCEE (2026)": "yes: docs/source_documents/CCEE_SUM001_2026-03.pdf (original PDF)",
+}
+
 CNJ = re.compile(r"\d{4,7}-?\d{2}\.\d{4}\.\d\.\d{2}\.\d{4}")
 SUGAR = re.compile(r"\b(UNICA|ÚNICA|a[çc]úcar|sucro|etanol|álcool|usinas? de cana)\b", re.I)
 
@@ -120,7 +126,7 @@ def main():
         data, sha = fetch(s, a.cache)
         src_rows.append({**{k: s[k] for k in ("ref", "notice_no", "title", "reference_month", "published", "url", "wayback")},
                          "sha256_retrieved": sha, "retrieved_from": raw_url(s["wayback"]), "retrieved_on": today,
-                         "redistributed": "no"})
+                         "redistributed": DEPOSITED.get(s["ref"], "no")})
         if s["kind"] == "none":
             continue
         text = html_text(data) if s["kind"] == "html" else extract_text(io.BytesIO(data))
